@@ -1,7 +1,9 @@
 # English
 
 **ColorCharacter:** Character used to define color and format in messages.yml like § or & with number or letter.
+
 **LineBreakSymbol:** Symbol used to start new line in a message.
+
 **InfoLanguage:** Language used in info and warnings messages. Only English and French supported.
 **PermissionRequired:** Define if players need permission to use /report command.
 **ReportOnline:** Allow or not reports of offline players.
