@@ -24,7 +24,7 @@ Sub-permissions gives their mother permission. For example, _tigerreports.staff.
 
 **tigerreports.*:** All permissions of plugin.
 
-# French
+# Français
 Voici une liste des permissions disponibles.
 Les sous-permissions donnent accès à leur permission mère. Par exemple, _tigerreports.staff.teleport_ donne la permission _tigerreports.staff_.
 
