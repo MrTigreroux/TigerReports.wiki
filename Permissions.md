@@ -1,51 +1,39 @@
 # English
-Here is a list of all available permissions.
-Sub-permissions gives their mother permission. For example, _tigerreports.staff.teleport_ gives _tigerreports.staff_ permission.
+>    Here is a list of all available permissions.  
+   Sub-permissions gives their mother permission. For example, `tigerreports.staff.teleport` gives `tigerreports.staff` permission.  
+<br>
 
-**tigerreports.report:** Permission to report a player with /report (not needed if PermissionRequired is disabled in config.yml).
+| Permission  | Effect  |
+| ----------- | ------- |
+| `tigerreports.report` | Allows to report a player with /report _(not needed if `PermissionRequired` is disabled in config.yml)_.
+| `tigerreports.report.exempt` | Prevent other players from reporting us.
+| `tigerreports.staff` | Allows to see and process reports.
+| `tigerreports.staff.teleport` | Allows to teleport to participants of report.
+| `tigerreports.staff.archive` | Allows to archive reports.
+| `tigerreports.staff.archive.auto` | Allows to automatically archive when processing a report.
+| `tigerreports.staff.remove` | Allows to remove reports.
+| `tigerreports.staff.advanced` | Allows to manage important and done reports and change data of a player.
+| `tigerreports.staff.*` | Gives all staff permissions.
+| `tigerreports.manage` | Allows to reload the plugin.
+| `tigerreports.*` | Gives all permissions.
 
-**tigerreports.report.exempt:** Permission to prevent other players from reporting us.
-
-**tigerreports.staff:** Permission to see and process reports.
-
-**tigerreports.staff.teleport:** Permission to teleport to participants of report.
-
-**tigerreports.staff.archive:** Permission to archive reports.
-
-**tigerreports.staff.archive.auto:** Permission to archive automatically when processing a report.
-
-**tigerreports.staff.remove:** Permission to remove reports.
-
-**tigerreports.staff.advanced:** Permission to manage important and done reports and change data of a player.
-
-**tigerreports.staff.*:** All staff permissions.
-
-**tigerreports.manage:** Permission to reload files.
-
-**tigerreports.*:** All permissions of plugin.
+<br>
 
 # Français
-Voici une liste des permissions disponibles.
-Les sous-permissions donnent accès à leur permission mère. Par exemple, _tigerreports.staff.teleport_ donne la permission _tigerreports.staff_.
+>    Voici une liste des permissions disponibles.  
+   Les sous-permissions donnent accès à leur permission mère. Par exemple, `tigerreports.staff.teleport` donne la permission `tigerreports.staff`.  
+<br>
 
-**tigerreports.report:** Permission pour signaler un joueur via /report (non nécessaire si PermissionRequired est désactivé dans config.yml).
-
-**tigerreports.report.exempt:** Permission pour empêcher les autres joueurs de nous signaler.
-
-**tigerreports.staff:** Permission pour voir les signalements.
-
-**tigerreports.staff.teleport:** Permission pour se téléporter aux joueurs impliqués dans un signalement.
-
-**tigerreports.staff.archive:** Permission pour archiver les signalements.
-
-**tigerreports.staff.archive.auto:** Permission pour archiver automatiquement les signalements que l'on traite.
-
-**tigerreports.staff.remove:** Permission pour supprimer les signalements.
-
-**tigerreports.staff.advanced:** Permission pour gérer les signalements importants et traités ainsi que changer les données d'un utilisateur.
-
-**tigerreports.staff.*:** Toutes les permissions d'un membre de l'équipe de modération.
-
-**tigerreports.manage:** Permission pour recharger le plugin.
-
-**tigerreports.*:** Toutes les permissions du plugin.
+| Permission  | Effet  |
+| ----------- | ------ |
+| `tigerreports.report` | Autorise à signaler un joueur via /report _(non nécessaire si `PermissionRequired` est désactivé dans config.yml)_.
+| `tigerreports.report.exempt` | Empêche les autres joueurs de nous signaler.
+| `tigerreports.staff` | Autorise à voir les signalements.
+| `tigerreports.staff.teleport` | Autorise à se téléporter aux joueurs impliqués dans un signalement.
+| `tigerreports.staff.archive` | Autorise à archiver les signalements.
+| `tigerreports.staff.archive.auto` | Permet d'archiver automatiquement les signalements que l'on traite.
+| `tigerreports.staff.remove` | Autorise à supprimer les signalements.
+| `tigerreports.staff.advanced` | Autorise à gérer les signalements importants et traités ainsi que changer les données d'un utilisateur.
+| `tigerreports.staff.*` | Donne toutes les permissions d'un membre de l'équipe de modération.
+| `tigerreports.manage` | Autorise à recharger (reload) le plugin.
+| `tigerreports.*` | Donne toutes les permissions du plugin.
