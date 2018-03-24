@@ -25,13 +25,13 @@
 
 | Commande | Action |
 | -------- | ------ |
-| /report \<joueur\> (raison) | Signaler un joueur spécifique.
-| /reports reload | Recharger le plugin.
-| /reports | Ouvrir le menu général des signalements.
-| /reports #\<identifiant du signalement\> | Ouvrir le menu d'un signalement précis.
-| /reports user \<joueur\> | Ouvrir le menu de gestion des données d'un utilisateur.
-| /reports stopcooldown \<joueur\> | Annuler le temps d'attente d'un joueur.
-| /reports notify | Changer l'état des notifications (pour les membres de l'équipe).
-| /reports archiveall | Archiver tous les signalements traités.
-| /reports archives | Afficher tous les signalements archivés.
-| /reports removeall | Supprimer tous les signalements archivés.
+| /report \<joueur\> (raison) | Signale un joueur spécifique.
+| /reports reload | Recharge le plugin.
+| /reports | Ouvre le menu général des signalements.
+| /reports #\<identifiant du signalement\> | Ouvre le menu d'un signalement précis.
+| /reports user \<joueur\> | Ouvre le menu de gestion des données d'un utilisateur.
+| /reports stopcooldown \<joueur\> | Annule le temps d'attente d'un joueur.
+| /reports notify | Change l'état des notifications (pour les membres de l'équipe).
+| /reports archiveall | Archive tous les signalements traités.
+| /reports archives | Affiche tous les signalements archivés.
+| /reports removeall | Supprime tous les signalements archivés.
