@@ -1,4 +1,7 @@
 # English
+>   Here is a list of all configurable parameters.  
+   Remember to type `/reports reload` command to apply your changes on the server.
+<br>
 
 **ColorCharacter:** Character used to define color and format in messages.yml like § or & with number or letter.
 
@@ -33,29 +36,29 @@ Usable tags in the commands: _Server_, _Date_, _Signalman_, _Reported_ and _Reas
 
 **StaffSound:** Sound used on staff activity message. (Put "none" to disable).
 
-**MessagesHistory:** Define amount of messages saved for messages history of a report. Messages of participants of a report posted before the report will be shown left clicking on the Data book (enchanted) in the report menu.
-This feature can be disabled putting 0 on this parameter.
+**MessagesHistory:** Define amount of messages saved for messages history of a report. Messages of participants of a report posted before the report will be shown left clicking on the Data book (enchanted) in the report menu.  
+   This feature can be disabled putting 0 on this parameter.
 
 **CommandsHistory:** List of saved commands in messages history. Put "none" to don't save any command.
 
 **ReportedImmunity:** Define time in seconds between 2 reports of same player.
 
-**ReportsNotifications:** Define when to show notifications of all reports with specific status (like waiting to remember that we must process them).
-It can be configured to be shown on connection and/or each X minutes to online staff.
+**ReportsNotifications:** Define when to show notifications of all reports with specific status (like waiting to remember that we must process them).  
+   It can be configured to be shown on connection and/or each X minutes to online staff.
 
 **OnlyDoneArchives:** Prevent archive of unprocessed reports.
 
 **CustomReasons:** Define if reports with a non default reason are allowed. To allow them, put "yes".
 
-**DefaultReasons:** Define defaults reasons displayed in a GUI when player doesn't type reason with /report command.
-Format:
-  ReasonNumber:
-    Name: Reason of report
-    Item: Material-Type or Material-Type:Damage or Skull-Owner.
+**DefaultReasons:** Define defaults reasons displayed in a GUI when player doesn't type any reason with /report command.
 
-
+<br>
 
 # Français
+>   Voici une liste de tous les paramètres configurables.  
+   Pensez à taper la commande `/reports reload` pour appliquer vos changements sur le serveur.
+<br>
+
 **ColorCharacter:** Caractère utilisé pour définir une couleur ou un format d'écriture dans messages.yml comme § ou & avec un nombre ou une lettre derrière.
 
 **LineBreakSymbol:** Symbole utilisé pour sauter une ligne.
@@ -89,22 +92,18 @@ Tags utilisables: _Server_, _Date_, _Signalman_, _Reported_ and _Reason_
 
 **StaffSound:** Son utilisé à chaque action de l'équipe.
 
-**MessagesHistory:** Définit le nombre de messages sauvegardés pour l'historique des signalements. Les messages des joueurs impliqués dans un signalement seront affichés en faisant clic gauche sur le livre de données (enchanté) dans le menu du signalement.
-Cette fonctionnalité peut être retirée en mettant 0 à ce paramètre.
+**MessagesHistory:** Définit le nombre de messages sauvegardés pour l'historique des signalements. Les messages des joueurs impliqués dans un signalement seront affichés en faisant clic gauche sur le livre de données (enchanté) dans le menu du signalement.  
+   Cette fonctionnalité peut être retirée en mettant 0 à ce paramètre.
 
 **CommandsHistory:** Liste de commandes à sauvegarder pour l'historique des messages. Mettre "none" pour ne sauvegarder aucune commande.
 
 **ReportedImmunity:** Définit le temps d'attente en secondes entre deux signalements d'un même joueur.
 
-**ReportsNotifications:** Définit quand afficher les notifications de tous les signalements avec un statut particulier (comme en attente pour rappeler qu'il faut les traiter).
+**ReportsNotifications:**   Définit quand afficher les notifications de tous les signalements avec un statut particulier (comme en attente pour rappeler qu'il faut les traiter).  
+   Cela peut être configuré pour être affiché à la connexion et/ou chaque X minutes aux membres de l'équipe en ligne.
 
-Cela peut être configuré pour être affiché à la connexion et/ou chaque X minutes aux membres de l'équipe en ligne.
 **OnlyDoneArchives:** Empêche ou non l'archivage de signalements non traités.
 
 **CustomReasons:** Définit si les raisons personnalisées sont autorisées ou seules les raisons par défaut sont autorisées.
 
 **DefaultReasons:** Définit les raisons par défaut d'un signalement.
-Format:
-  ReasonNumber:
-    Name: Raison du signalement
-    Item: Material-Type ou Material-Type:Durabilité or Skull-Pseudo.
