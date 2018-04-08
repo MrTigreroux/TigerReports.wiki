@@ -14,7 +14,7 @@
 | /reports notify | Changes state of report notifications (for staff members).
 | /reports archiveall | Archives all reports that are marked as Done.
 | /reports archives | Displays all archived reports.
-| /reports removeall | Removes all archived reports.
+| /reports deleteall | Deletes all archived reports.
 
 <br>
 
@@ -34,4 +34,4 @@
 | /reports notify | Change l'état des notifications (pour les membres de l'équipe).
 | /reports archiveall | Archive tous les signalements traités.
 | /reports archives | Affiche tous les signalements archivés.
-| /reports removeall | Supprime tous les signalements archivés.
+| /reports deleteall | Supprime tous les signalements archivés.
