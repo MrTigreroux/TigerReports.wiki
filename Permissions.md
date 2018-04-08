@@ -11,10 +11,10 @@
 | `tigerreports.staff.teleport` | Allows to teleport to participants of report.
 | `tigerreports.staff.archive` | Allows to archive reports.
 | `tigerreports.staff.archive.auto` | Allows to automatically archive when processing a report.
-| `tigerreports.staff.remove` | Allows to remove reports.
-| `tigerreports.staff.advanced` | Allows to manage important and done reports and change data of a player.
+| `tigerreports.staff.delete` | Allows to delete reports.
+| `tigerreports.staff.advanced` | Allows to manage important and done reports and see the advanced data of the reports.
 | `tigerreports.staff.*` | Gives all staff permissions.
-| `tigerreports.manage` | Allows to reload the plugin.
+| `tigerreports.manage` | Allows to reload the plugin and change statistics of players.
 | `tigerreports.*` | Gives all permissions.
 
 <br>
@@ -32,8 +32,8 @@
 | `tigerreports.staff.teleport` | Autorise à se téléporter aux joueurs impliqués dans un signalement.
 | `tigerreports.staff.archive` | Autorise à archiver les signalements.
 | `tigerreports.staff.archive.auto` | Permet d'archiver automatiquement les signalements que l'on traite.
-| `tigerreports.staff.remove` | Autorise à supprimer les signalements.
-| `tigerreports.staff.advanced` | Autorise à gérer les signalements importants et traités ainsi que changer les données d'un utilisateur.
+| `tigerreports.staff.delete` | Autorise à supprimer les signalements.
+| `tigerreports.staff.advanced` | Autorise à gérer les signalements importants et traités ainsi qu'à voir les données avancées des signalements.
 | `tigerreports.staff.*` | Donne toutes les permissions d'un membre de l'équipe de modération.
-| `tigerreports.manage` | Autorise à recharger (reload) le plugin.
+| `tigerreports.manage` | Autorise à recharger (reload) le plugin et à modifier les statistiques des joueurs.
 | `tigerreports.*` | Donne toutes les permissions du plugin.
