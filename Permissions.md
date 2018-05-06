@@ -1,6 +1,6 @@
 # English
 >    Here is a list of all available permissions.  
-   Sub-permissions gives their mother permission. For example, `tigerreports.staff.teleport` gives `tigerreports.staff` permission.  
+   Sub-permissions give their mother permission. For example, `tigerreports.staff.teleport` gives `tigerreports.staff` permission.  
 <br>
 
 | Permission  | Effect  |
