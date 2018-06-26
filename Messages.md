@@ -47,7 +47,7 @@ Si les messages ne sont pas changés cela signifie que vous avez encodé avec le
 
 **Remarque:** Vous ne pouvez pas mettre de commentaire (`#Message`) à la première ligne du fichier. Si vous en mettez un vos messages ne seront tout simplement pas changés.
 
-## Messages basiques
+## Messages de base
 Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** pour sélectionner tous les messages et ensuite copiez/collez (**CTRL + C** puis **CTRL + V**)
 
 [![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
