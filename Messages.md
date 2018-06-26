@@ -1,0 +1,59 @@
+# English
+Messages are by default in french but all can be modified in _messages.yml_ file.
+## Why messages are by default in french
+Because I'm french I don't want the default messages of the plugin to have bad english but I nevertheless wrote a base of english below if you don't have the time/motivation to translate them by yourself.
+They are updated after all new versions.
+
+## Encoding
+If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANSI**, else you must encode it with **UTF-8**.
+<br>
+
+| Minecraft version | Encoding format |
+| :---------------: | :-------------: |
+| 1.8 or less   | ANSI |
+| 1.9 or more   | UTF-8 |
+
+If messages are not changed, that means that you encoded with wrong format.
+
+**Note:** You can't put a comment (`#Message`) at first line of the file. If you do it messages will simply not be implemented.
+
+## Basic messages
+Click on your language below, then hold **CTRL and A** keys to select all the messages and then copy/paste them (**CTRL + C** then **CTRL + V**).
+
+[![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
+
+
+[![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/french.yml)
+
+
+[![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
+
+<br>
+
+# Français
+Les messages sont par défaut en français mais tout peut être changé dans le fichier _messages.yml_.
+Ces messages sont actualisés à chaque nouvelle version.
+
+## Encodage
+Si vous utilisez la version Minecraft 1.8 ou inférieure, vous devez encoder le fichier _messages.yml_ en **ANSI**, sinon vous devez l'encoder en **UTF-8**.
+<br>
+
+| Version Minecraft | Format d'encodage |
+| :---------------: | :-------------: |
+| 1.8 ou inférieure   | ANSI |
+| 1.9 ou supérieure   | UTF-8 |
+
+Si les messages ne sont pas changés cela signifie que vous avez encodé avec le mauvais format.
+
+**Remarque:** Vous ne pouvez pas mettre de commentaire (`#Message`) à la première ligne du fichier. Si vous en mettez un vos messages ne seront tout simplement pas changés.
+
+## Messages basiques
+Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** pour sélectionner tous les messages et ensuite copiez/collez (**CTRL + C** puis **CTRL + V**)
+
+[![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
+
+
+[![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/french.yml)
+
+
+[![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
