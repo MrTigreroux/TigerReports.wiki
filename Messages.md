@@ -29,6 +29,8 @@ Click on your language below, then hold **CTRL and A** keys to select all the me
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
 
+<a href="https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml" target="_blank">![](https://i.imgur.com/ilAW4Uq.png)</a>
+
 <br>
 
 # Français
