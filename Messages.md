@@ -32,7 +32,6 @@ Click on your language below, then hold **CTRL and A** keys to select all the me
 
 # Français
 Les messages sont par défaut en français mais tout peut être changé dans le fichier _messages.yml_.
-Ces messages sont actualisés à chaque nouvelle version.
 
 ## Encodage
 Si vous utilisez la version Minecraft 1.8 ou inférieure, vous devez encoder le fichier _messages.yml_ en **ANSI**, sinon vous devez l'encoder en **UTF-8**.
