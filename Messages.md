@@ -12,10 +12,11 @@ If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANS
 | :---------------: | :-------------: |
 | 1.8 or less   | ANSI |
 | 1.9 or more   | UTF-8 |
+<br>
 
-If messages are not changed, that means that you encoded with wrong format.
+ℹ️ If messages are not changed, that means that you encoded with wrong format.
 
-**Note:** You can't put a comment (`#Message`) at first line of the file. If you do it messages will simply not be implemented.
+⚠️ You can't put a comment (`#Message`) at first line of the file. If you do it messages will simply not be implemented.
 
 ## Basic messages
 Click on your language below, then hold **CTRL and A** keys to select all the messages and then copy/paste them (**CTRL + C** then **CTRL + V**).
@@ -41,10 +42,11 @@ Si vous utilisez la version Minecraft 1.8 ou inférieure, vous devez encoder le 
 | :---------------: | :-------------: |
 | 1.8 ou inférieure   | ANSI |
 | 1.9 ou supérieure   | UTF-8 |
+<br>
 
-Si les messages ne sont pas changés cela signifie que vous avez encodé avec le mauvais format.
+ℹ️ Si les messages ne sont pas changés cela signifie que vous avez encodé avec le mauvais format.
 
-**Remarque:** Vous ne pouvez pas mettre de commentaire (`#Message`) à la première ligne du fichier. Si vous en mettez un vos messages ne seront tout simplement pas changés.
+⚠️ Vous ne pouvez pas mettre de commentaire (`#Message`) à la première ligne du fichier. Si vous en mettez un vos messages ne seront tout simplement pas changés.
 
 ## Messages de base
 Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** pour sélectionner tous les messages et ensuite copiez/collez (**CTRL + C** puis **CTRL + V**)
