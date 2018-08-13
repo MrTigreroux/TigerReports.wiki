@@ -31,6 +31,8 @@ Click on your language below, then hold **CTRL and A** keys to select all the me
 
 <br>
 
+--------------------------------------------------------------------------------
+
 # Français
 Les messages sont par défaut en français mais tout peut être changé dans le fichier _messages.yml_.
 
