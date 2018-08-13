@@ -55,6 +55,8 @@ Usable tags in the commands: _Server_, _Date_, _Signalman_, _Reported_ and _Reas
 
 <br>
 
+--------------------------------------------------------------------------------
+
 # Français
 >   Voici une liste de tous les paramètres configurables.  
    Pensez à taper la commande `/reports reload` pour appliquer vos changements sur le serveur.  
