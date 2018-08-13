@@ -19,6 +19,8 @@
 
 <br>
 
+--------------------------------------------------------------------------------
+
 # Français
 >    Voici une liste des permissions disponibles.  
    Les sous-permissions donnent accès à leur permission mère. Par exemple, `tigerreports.staff.teleport` donne la permission `tigerreports.staff`.  
