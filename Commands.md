@@ -18,6 +18,8 @@
 
 <br>
 
+--------------------------------------------------------------------------------
+
 # Français
 >   Voici une liste de toutes les commandes.  
    Les paramètres entre `<...>` sont obligatoires et ceux entre `(...)` sont optionnels.
