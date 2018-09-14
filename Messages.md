@@ -29,6 +29,8 @@ Click on your language below, then hold **CTRL and A** keys to select all the me
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
 
+[![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/german.yml)
+
 <br>
 
 --------------------------------------------------------------------------------
@@ -60,3 +62,5 @@ Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** 
 
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
+
+[![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/german.yml)
