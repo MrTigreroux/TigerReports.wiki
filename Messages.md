@@ -20,12 +20,14 @@ If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANS
 
 ## Basic messages
 Click on your language below, then hold **CTRL and A** keys to select all the messages and then copy/paste them (**CTRL + C** then **CTRL + V**).
+<br>
+_(thanks to people who shared these translations, their pseudo is at the top of the file)_
 
 [![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
 
-
 [![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/french.yml)
 
+[![](https://i.imgur.com/uFOOEoK.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/spanish.yml)
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
 
@@ -54,12 +56,14 @@ Si vous utilisez la version Minecraft 1.8 ou inférieure, vous devez encoder le 
 
 ## Messages de base
 Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** pour sélectionner tous les messages et ensuite copiez/collez (**CTRL + C** puis **CTRL + V**)
+<br>
+_(Merci aux personnes qui ont partagé ces traductions, leur pseudo est tout en haut du fichier)_
 
 [![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
 
-
 [![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/french.yml)
 
+[![](https://i.imgur.com/uFOOEoK.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/spanish.yml)
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
 
