@@ -6,14 +6,14 @@
 | Permission  | Effect  |
 | ----------- | ------- |
 | `tigerreports.report` | Allows to report a player with /report _(not needed if `PermissionRequired` is disabled in config.yml)_.
-| `tigerreports.report.exempt` | Prevent other players from reporting us.
-| `tigerreports.staff` | Allows to see and process reports.
-| `tigerreports.staff.teleport` | Allows to teleport to participants of report.
+| `tigerreports.report.exempt` | Prevents other players from reporting us.
+| `tigerreports.staff` | Allows to see and process the reports.
+| `tigerreports.staff.teleport` | Allows to teleport to participants of a report.
 | `tigerreports.staff.archive` | Allows to archive reports.
-| `tigerreports.staff.archive.auto` | Allows to automatically archive when processing a report.
+| `tigerreports.staff.archive.auto` | Allows to automatically archive a report when processing it.
 | `tigerreports.staff.delete` | Allows to delete reports.
 | `tigerreports.staff.advanced` | Allows to manage important and done reports and see the advanced data of the reports.
-| `tigerreports.staff.*` | Gives all staff permissions.
+| `tigerreports.staff.*` | Gives all permissions related to reports processing.
 | `tigerreports.manage` | Allows to reload the plugin and change statistics of players.
 | `tigerreports.*` | Gives all permissions.
 
@@ -36,6 +36,6 @@
 | `tigerreports.staff.archive.auto` | Permet d'archiver automatiquement les signalements que l'on traite.
 | `tigerreports.staff.delete` | Autorise à supprimer les signalements.
 | `tigerreports.staff.advanced` | Autorise à gérer les signalements importants et traités ainsi qu'à voir les données avancées des signalements.
-| `tigerreports.staff.*` | Donne toutes les permissions d'un membre de l'équipe de modération.
+| `tigerreports.staff.*` | Donne toutes les permissions de gestion des signalements.
 | `tigerreports.manage` | Autorise à recharger (reload) le plugin et à modifier les statistiques des joueurs.
 | `tigerreports.*` | Donne toutes les permissions du plugin.
