@@ -24,6 +24,7 @@ If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANS
 
 ## Update your messages
 If you recently updated TigerReports to the latest version, you can update your messages (in _messages.yml_ file) with this online tool:
+<br>
 [![Messages updater tool](https://i.imgur.com/DBRcoye.png)](http://mrtigreroux.000webhostapp.com/plugins/tigerreports.php)
 
 <br>
@@ -68,6 +69,7 @@ Si vous utilisez la version Minecraft 1.8 ou inférieure, vous devez encoder le 
 
 ## Mettre à jour vos messages
 Si vous avez récemment mis à jour TigerReports vers la dernière version, vous pouvez mettre à jour vos messages avec cet outil en ligne:
+<br>
 [![Messages updater tool](https://i.imgur.com/ZACI7HI.png)](http://mrtigreroux.000webhostapp.com/plugins/tigerreports.php)
 
 <br>
