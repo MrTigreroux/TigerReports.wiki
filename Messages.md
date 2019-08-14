@@ -4,6 +4,8 @@ Messages are by default in french but all can be modified in _messages.yml_ file
 Because I'm french I don't want the default messages of the plugin to have bad english but I nevertheless wrote a base of english below if you don't have the time/motivation to translate them by yourself.
 They are updated after all new versions.
 
+<br>
+
 ## Encoding
 If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANSI**, else you must encode it with **UTF-8**.
 <br>
@@ -17,6 +19,14 @@ If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANS
 ℹ️ If messages are not changed, that means that you encoded with wrong format.
 
 ⚠️ You can't put a comment (`#Message`) at first line of the file. If you do it messages will simply not be implemented.
+
+<br>
+
+## Update your messages
+If you recently updated TigerReports to the latest version, you can update your messages (in _messages.yml_ file) with this online tool:
+[![Messages updater tool](https://i.imgur.com/DBRcoye.png)](http://mrtigreroux.000webhostapp.com/plugins/tigerreports.php)
+
+<br>
 
 ## Basic messages
 Click on your language below, then hold **CTRL and A** keys to select all the messages and then copy/paste them (**CTRL + C** then **CTRL + V**).
@@ -53,6 +63,14 @@ Si vous utilisez la version Minecraft 1.8 ou inférieure, vous devez encoder le 
 ℹ️ Si les messages ne sont pas changés cela signifie que vous avez encodé avec le mauvais format.
 
 ⚠️ Vous ne pouvez pas mettre de commentaire (`#Message`) à la première ligne du fichier. Si vous en mettez un vos messages ne seront tout simplement pas changés.
+
+<br>
+
+## Mettre à jour vos messages
+Si vous avez récemment mis à jour TigerReports vers la dernière version, vous pouvez mettre à jour vos messages avec cet outil en ligne:
+[![Messages updater tool](https://i.imgur.com/ZACI7HI.png)](http://mrtigreroux.000webhostapp.com/plugins/tigerreports.php)
+
+<br>
 
 ## Messages de base
 Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** pour sélectionner tous les messages et ensuite copiez/collez (**CTRL + C** puis **CTRL + V**)
