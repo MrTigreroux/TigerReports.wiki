@@ -9,7 +9,7 @@
 
 <br>
 
-![Steps1](https://i.imgur.com/nk32N6U.png)
+[![Steps1](https://i.imgur.com/nk32N6U.png)](https://i.imgur.com/nk32N6U.png)
 
 <br>
 <br>
@@ -20,7 +20,7 @@
 
 <br>
 
-![Steps2](https://i.imgur.com/dysFWy2.png)
+[![Steps2](https://i.imgur.com/dysFWy2.png)](https://i.imgur.com/dysFWy2.png)
 
 <br>
 
@@ -37,7 +37,7 @@
 
 <br>
 
-![Steps1](https://i.imgur.com/nk32N6U.png)
+[![Steps1](https://i.imgur.com/nk32N6U.png)](https://i.imgur.com/nk32N6U.png)
 
 <br>
 <br>
@@ -48,6 +48,6 @@
 
 <br>
 
-![Steps2](https://i.imgur.com/dysFWy2.png)
+[![Steps2](https://i.imgur.com/dysFWy2.png)](https://i.imgur.com/dysFWy2.png)
 
 <br>
