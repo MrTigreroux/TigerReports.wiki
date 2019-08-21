@@ -1,11 +1,11 @@
 # English
->   You will see here how to change the type of reporter_uuid column on your MySQL database.  
+>   You will see here how to change the type of 'reporter_uuid' (or 'reason') column on your MySQL database.  
   If you use the SQLite (default) database, you don't need to do anything.
 <br>
 
 * Go on the phpMyAdmin page of your MySQL database.
 * Open the **Structure** tab of **tigerreports_reports** table.
-* Click on **Modify** button of the **reporter_uuid** column (displayed on line 6).
+* Click on **Modify** button of the **reporter_uuid (or reason)** column (displayed on line 6).
 
 <br>
 
@@ -27,13 +27,13 @@
 --------------------------------------------------------------------------------
 
 # Français
->   Voici une aide pour changer le type de la colonne reporter_uuid dans votre base de données MySQL.  
+>   Voici une aide pour changer le type de la colonne "reporter_uuid" (ou "reason") dans votre base de données MySQL.  
   Si vous utilisez la base de données SQLite (par défaut), vous n'avez rien à faire.
 <br>
 
 * Allez sur la page phpMyAdmin de votre base de données MySQL.
 * Ouvrez l'onglet **Structure** de la table **tigerreports_reports**.
-* Cliquez sur le bouton **Modifier** de la colonne **reporter_uuid** (affichée à la ligne 6).
+* Cliquez sur le bouton **Modifier** de la colonne **reporter_uuid (ou reason)** (affichée à la ligne 6).
 
 <br>
 
