@@ -1,5 +1,5 @@
 # English
->   You will see here how to change the type of 'reporter_uuid' (or 'reason') column on your MySQL database.  
+>   You will see here how to change the type of 'reporter_uuid' (or 'reason', 'reported_ip', 'reporter_ip') column on your MySQL database.  
   If you use the SQLite (default) database, you don't need to do anything.
 <br>
 
@@ -27,7 +27,7 @@
 --------------------------------------------------------------------------------
 
 # Français
->   Voici une aide pour changer le type de la colonne "reporter_uuid" (ou "reason") dans votre base de données MySQL.  
+>   Voici une aide pour changer le type de la colonne "reporter_uuid" (ou "reason", "reported_ip", "reporter_ip") dans votre base de données MySQL.  
   Si vous utilisez la base de données SQLite (par défaut), vous n'avez rien à faire.
 <br>
 
