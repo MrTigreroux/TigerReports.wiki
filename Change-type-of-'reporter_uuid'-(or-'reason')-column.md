@@ -5,7 +5,7 @@
 
 * Go on the phpMyAdmin page of your MySQL database.
 * Open the **Structure** tab of **tigerreports_reports** table.
-* Click on **Modify** button of the **reporter_uuid (or reason)** column (displayed on line 6).
+* Click on **Modify** button of the **reporter_uuid (or reason / reported_ip / reporter_ip)** column (displayed on line 6).
 
 <br>
 
@@ -15,7 +15,7 @@
 <br>
 
 * Change **type** (from CHAR) to **VARCHAR** (or **TEXT** if you have many reporters for the same reason).
-* Change **size** (from 36) to **255** (or more if TEXT).
+* Change **size** (from 36) to **255** (or more if TEXT, or **46** if reported_ip or reporter_ip).
 * Save your changes
 
 <br>
@@ -33,7 +33,7 @@
 
 * Allez sur la page phpMyAdmin de votre base de données MySQL.
 * Ouvrez l'onglet **Structure** de la table **tigerreports_reports**.
-* Cliquez sur le bouton **Modifier** de la colonne **reporter_uuid (ou reason)** (affichée à la ligne 6).
+* Cliquez sur le bouton **Modifier** de la colonne **reporter_uuid (ou reason / reported_ip / reporter_ip)** (affichée à la ligne 6).
 
 <br>
 
@@ -43,7 +43,7 @@
 <br>
 
 * Changez le **type** (CHAR) en **VARCHAR** (ou **TEXT** si vous avez beaucoup de signaleurs pour la même raison).
-* Changez la **taille** (36) en **255** (ou plus si TEXT).
+* Changez la **taille** (36) en **255** (ou plus si TEXT, ou **46** si reported_ip ou reporter_ip).
 * Enregistrez les changements.
 
 <br>
