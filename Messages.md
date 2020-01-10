@@ -46,7 +46,7 @@ _(thanks to people who shared these translations, their pseudo is at the top of 
 
 [![](https://i.imgur.com/YytHTVH.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/vietnamese.yml)
 
-[![](https://i.imgur.com/6FT1c4M.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/dutch.yml)
+[![](https://i.imgur.com/8xgpfV1.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/dutch.yml)
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
 
@@ -99,7 +99,7 @@ _(Merci aux personnes qui ont partagé ces traductions, leur pseudo est tout en 
 
 [![](https://i.imgur.com/YytHTVH.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/vietnamese.yml)
 
-[![](https://i.imgur.com/6FT1c4M.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/dutch.yml)
+[![](https://i.imgur.com/8xgpfV1.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/dutch.yml)
 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
 
