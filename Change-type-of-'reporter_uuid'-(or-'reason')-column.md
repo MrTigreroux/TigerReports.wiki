@@ -1,11 +1,11 @@
 # English
->   You will see here how to change the type of 'reporter_uuid' (or 'reason', 'reported_ip', 'reporter_ip') column on your MySQL database.  
+>   You will see here how to change the type of 'reporter_uuid' (or 'reason', 'reported_ip', 'reporter_ip', 'appreciation') column on your MySQL database.  
   If you use the SQLite (default) database, you don't need to do anything.
 <br>
 
 * Go on the phpMyAdmin page of your MySQL database.
 * Open the **Structure** tab of **tigerreports_reports** table.
-* Click on **Modify** button of the **reporter_uuid (or reason / reported_ip / reporter_ip)** column (displayed on line 6).
+* Click on **Modify** button of the **reporter_uuid (or reason / reported_ip / reporter_ip / appreciation)** column (displayed on line 6).
 
 <br>
 
@@ -27,13 +27,13 @@
 --------------------------------------------------------------------------------
 
 # Français
->   Voici une aide pour changer le type de la colonne "reporter_uuid" (ou "reason", "reported_ip", "reporter_ip") dans votre base de données MySQL.  
+>   Voici une aide pour changer le type de la colonne "reporter_uuid" (ou "reason", "reported_ip", "reporter_ip", "appreciation") dans votre base de données MySQL.  
   Si vous utilisez la base de données SQLite (par défaut), vous n'avez rien à faire.
 <br>
 
 * Allez sur la page phpMyAdmin de votre base de données MySQL.
 * Ouvrez l'onglet **Structure** de la table **tigerreports_reports**.
-* Cliquez sur le bouton **Modifier** de la colonne **reporter_uuid (ou reason / reported_ip / reporter_ip)** (affichée à la ligne 6).
+* Cliquez sur le bouton **Modifier** de la colonne **reporter_uuid (ou reason / reported_ip / reporter_ip / appreciation)** (affichée à la ligne 6).
 
 <br>
 
