@@ -5,7 +5,7 @@
 
 * Go on the phpMyAdmin page of your MySQL database.
 * Open the **Structure** tab of **tigerreports_reports** table.
-* Click on **Modify** button of the **reporter_uuid (or reason / reported_ip / reporter_ip / appreciation)** column (displayed on line 6).
+* Click on **Modify** button of the **reporter_uuid (or reason / reported_ip / reporter_ip / appreciation)** column (displayed in line 6).
 
 <br>
 
