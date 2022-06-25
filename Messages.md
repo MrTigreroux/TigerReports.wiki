@@ -25,7 +25,7 @@ If you use Minecraft 1.8 or less, you must encode _messages.yml_ file with **ANS
 ## Update your messages
 If you recently updated TigerReports to the latest version, you can update your messages (in _messages.yml_ file) with this online tool:
 <br>
-[![Messages updater tool](https://i.imgur.com/DBRcoye.png)](http://mrtigreroux.000webhostapp.com/plugins/tigerreports.php)
+[![Messages updater tool](https://i.imgur.com/DBRcoye.png)](https://mrtigreroux.github.io/plugins/tigerreports)
 
 <br>
 
@@ -34,23 +34,23 @@ Click on your language below, then hold **CTRL and A** keys to select all the me
 <br>
 _(thanks to people who shared these translations, their pseudo is at the top of the file)_
 
-[![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
+[![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/english.yml)
 
-[![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/french.yml)
+[![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/french.yml)
 
-[![](https://i.imgur.com/uFOOEoK.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/spanish.yml)
+[![](https://i.imgur.com/uFOOEoK.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/spanish.yml)
 
-[![](https://i.imgur.com/km40kWA.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/chinese.yml)
+[![](https://i.imgur.com/km40kWA.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/chinese.yml)
 
-[![](https://i.imgur.com/Hwsn5Ge.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/russian.yml)
+[![](https://i.imgur.com/Hwsn5Ge.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/russian.yml)
 
-[![](https://i.imgur.com/YytHTVH.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/vietnamese.yml)
+[![](https://i.imgur.com/YytHTVH.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/vietnamese.yml)
 
-[![](https://i.imgur.com/8xgpfV1.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/dutch.yml)
+[![](https://i.imgur.com/8xgpfV1.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/dutch.yml)
 
-[![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
+[![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/polish.yml)
 
-[![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/german.yml)
+[![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/german.yml)
 
 <br>
 
@@ -87,20 +87,20 @@ Cliquez sur votre langue ci-dessous, puis appuyez sur les touches **CTRL et A** 
 <br>
 _(Merci aux personnes qui ont partagé ces traductions, leur pseudo est tout en haut du fichier)_
 
-[![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/english.yml)
+[![](https://i.imgur.com/lBQN30l.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/english.yml)
 
-[![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/french.yml)
+[![](https://i.imgur.com/Qmo8pko.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/french.yml)
 
-[![](https://i.imgur.com/uFOOEoK.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/spanish.yml)
+[![](https://i.imgur.com/uFOOEoK.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/spanish.yml)
 
-[![](https://i.imgur.com/km40kWA.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/chinese.yml)
+[![](https://i.imgur.com/km40kWA.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/chinese.yml)
 
-[![](https://i.imgur.com/Hwsn5Ge.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/russian.yml)
+[![](https://i.imgur.com/Hwsn5Ge.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/russian.yml)
 
-[![](https://i.imgur.com/YytHTVH.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/vietnamese.yml)
+[![](https://i.imgur.com/YytHTVH.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/vietnamese.yml)
 
-[![](https://i.imgur.com/8xgpfV1.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/dutch.yml)
+[![](https://i.imgur.com/8xgpfV1.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/dutch.yml)
 
-[![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/polish.yml)
+[![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/polish.yml)
 
-[![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/messages/german.yml)
+[![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/german.yml)
