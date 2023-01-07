@@ -1,7 +1,7 @@
 # English
 >   Here is a list of all configurable parameters.  
    Remember to type `/reports reload` command to apply your changes on the server.  
-   You can see the **default config.yml** settings [here](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/src/config.yml)
+   You can see the **default config.yml** settings [here](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/src/main/resources/config.yml)
 <br>
 
 **ColorCharacter:** Character used to define color and format in messages.yml like § or & with number or letter.
@@ -60,7 +60,7 @@ Usable tags in the commands: _Server_, _Date_, _Signalman_, _Reported_ and _Reas
 # Français
 >   Voici une liste de tous les paramètres configurables.  
    Pensez à taper la commande `/reports reload` pour appliquer vos changements sur le serveur.  
-   Vous pouvez voir les **paramètres par défaut** du fichier config.yml [ici](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/TigerReports/src/config.yml).
+   Vous pouvez voir les **paramètres par défaut** du fichier config.yml [ici](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/src/main/resources/config.yml).
 <br>
 
 **ColorCharacter:** Caractère utilisé pour définir une couleur ou un format d'écriture dans messages.yml comme § ou & avec un nombre ou une lettre derrière.
