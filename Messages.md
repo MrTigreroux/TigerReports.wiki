@@ -52,6 +52,8 @@ _(thanks to people who shared these translations, their pseudo is at the top of 
 
 [![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/german.yml)
 
+[![](https://i.imgur.com/Jy4Ddu9.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/italian.yml)
+
 <br>
 
 --------------------------------------------------------------------------------
@@ -104,3 +106,5 @@ _(Merci aux personnes qui ont partagé ces traductions, leur pseudo est tout en 
 [![](https://i.imgur.com/ilAW4Uq.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/polish.yml)
 
 [![](https://i.imgur.com/nbnV7we.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/german.yml)
+
+[![](https://i.imgur.com/Jy4Ddu9.png)](https://raw.githubusercontent.com/MrTigreroux/TigerReports/master/default-messages/italian.yml)
