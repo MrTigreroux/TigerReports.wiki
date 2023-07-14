@@ -28,7 +28,7 @@
 
 | Permission  | Effet  |
 | ----------- | ------ |
-| `tigerreports.report` | Autorise à signaler un joueur via /report _(non nécessaire si `PermissionRequired` est désactivé dans config.yml)_.
+| `tigerreports.report` | Autorise à signaler un joueur via `/report` _(non nécessaire si `PermissionRequired` est désactivé dans config.yml)_.
 | `tigerreports.report.exempt` | Empêche les autres joueurs de nous signaler.
 | `tigerreports.staff` | Autorise à voir et traiter tous les signalements, ainsi qu'à accéder aux statistiques des joueurs (commande `/reports user <joueur>`).
 | `tigerreports.staff.teleport` | Autorise à se téléporter aux joueurs impliqués dans un signalement.
