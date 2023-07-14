@@ -39,7 +39,7 @@
 | /reports punish \<joueur\> \<secondes\> | Empêche les signalements d'un joueur pendant une certaine durée.
 | /reports notify | Change l'état des notifications (pour les membres de l'équipe).
 | /reports \<archive / delete\> \<identifiant du signalement\> | Archive/supprime le signalement.
-| /reports comment \<identifiant du signalement\> \<commentaire\> | eAjoute le commentaire au signalement.
+| /reports comment \<identifiant du signalement\> \<commentaire\> | Ajoute le commentaire au signalement.
 | /reports archiveall | Archive tous les signalements traités.
 | /reports archives | Affiche tous les signalements archivés.
 | /reports deleteall \<archived / unarchived\> | Supprime tous les signalements archivés ou non archivés.
